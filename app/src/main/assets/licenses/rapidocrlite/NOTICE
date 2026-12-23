@@ -1,0 +1,15 @@
+RapidOCRLite v5.0.0a18
+https://github.com/RapidAI/RapidOCRLite
+Copyright (c) RapidAI contributors
+License: Apache License 2.0 (see LICENSE in this directory)
+
+PP-OCRv6 small models (det/rec + dictionary) and PP-OCRv4 mobile textline orientation cls model
+Source: https://modelscope.cn/models/RapidAI/RapidOCR (v3.10.0 / v3.9.2)
+Upstream: PaddleOCR / RapidOCR, Apache License 2.0
+Files:
+- PP-OCRv6_det_small.onnx
+- PP-OCRv6_rec_small.onnx
+- ppocrv6_dict.txt
+- ch_ppocr_mobile_v2.0_cls_mobile.onnx
+
+Native wrapper: third_party/ppocr_jni/ (HyTrans project, JNI wrapper around RapidOCRLite C API)

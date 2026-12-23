@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-21",
+  "format": "zip（ZIP_STORED，manifest.json 在根目录；仅一个离线完整模型包）",
+  "packs": [
+    {
+      "packId": "longmao-full",
+      "displayName": "龙猫翻译 完整离线模型包",
+      "packVersion": "1.0.0",
+      "file": "LongMaoTrans-FullPack-1.0.0.zip",
+      "size": 394677673,
+      "sha256": "78ef813d672e32e83d6b166a4ea508dd3992f5de5ec0aa5af82644ec2fce9895",
+      "appVariants": [
+        "longmao"
+      ],
+      "description": "一包导入全部模型：VoxNexus-MT-0.6B 翻译 + PP-OCRv6 small 文字识别（det/rec/dict/cls）",
+      "estimatedInstallBytes": 394675304
+    }
+  ]
+}
